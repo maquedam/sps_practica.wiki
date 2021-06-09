@@ -21,5 +21,9 @@ Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/refe
 Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
 
 5. Consulta el número de registros con estado_consulta igual a informativo y servicio igual a borrado:
+![Consulta](https://github.com/maquedam/sps_practica/blob/main/07_consulta_informativo_borrado.png)
+Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
+
+6. Obtener la suma de los valores en consultas_realizadas con estado_consulta igual a error:
 ![Consulta Suma](https://github.com/maquedam/sps_practica/blob/main/07_consulta_informativo_borrado.png)
 Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
