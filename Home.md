@@ -19,3 +19,7 @@ Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/refe
 4. Consulta el número de registros realizados por el administrador Juan Lara.:
 ![Consulta Juan Lara](https://github.com/maquedam/sps_practica/blob/main/06_consulta_juanlara.png)
 Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
+
+5. Consulta la suma de los valores en consultas_realizadas con estado_consulta igual a error
+![Consulta Suma](https://github.com/maquedam/sps_practica/blob/main/07_consulta_informativo_borrado.png)
+Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
