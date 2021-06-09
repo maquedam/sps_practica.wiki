@@ -10,3 +10,8 @@ Documentación: [Index templates](https://www.elastic.co/guide/en/elasticsearch/
 3. Se cargaron en el indice los Registros:
 ![Bulk](https://github.com/maquedam/sps_practica/blob/main/03_creacion_bulk.png)
 Documentación: [Bulk API](https://www.elastic.co/guide/en/elasticsearch/reference/7.13/docs-bulk.html)
+
+3. Se consultaron los registros con estado_consulta igual a error y consumo.
+![Consulta consumo](https://github.com/maquedam/sps_practica/blob/main/04_consulta_consumo.png)
+![Consulta error](https://github.com/maquedam/sps_practica/blob/main/05_consulta_error.png)
+Documentación: [Bulk API](https://www.elastic.co/guide/en/elasticsearch/reference/7.13/docs-bulk.html)
