@@ -17,5 +17,5 @@ Documentación: [Bulk API](https://www.elastic.co/guide/en/elasticsearch/referen
 Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
 
 4. Consulta el número de registros realizados por el administrador Juan Lara.:
-
+![Consulta Juan Lara](https://github.com/maquedam/sps_practica/blob/main/04_consulta_juanlara.png)
 Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
