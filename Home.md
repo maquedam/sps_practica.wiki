@@ -15,3 +15,7 @@ Documentación: [Bulk API](https://www.elastic.co/guide/en/elasticsearch/referen
 ![Consulta consumo](https://github.com/maquedam/sps_practica/blob/main/04_consulta_consumo.png)
 ![Consulta error](https://github.com/maquedam/sps_practica/blob/main/05_consulta_error.png)
 Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
+
+4. Consulta el número de registros realizados por el administrador Juan Lara.:
+
+Documentación: [Search APIs](https://www.elastic.co/guide/en/elasticsearch/reference/current/search.html)
